@@ -1,0 +1,16 @@
+{
+  "name": "whatsapp-test-bot",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Placeholder WhatsApp Cloud API webhook for test-show server setup.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

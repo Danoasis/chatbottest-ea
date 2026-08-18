@@ -1,0 +1,8 @@
+node_modules/
+.env
+.env.local
+npm-debug.log*
+CLAUDE.local.md
+
+# Dashboard captures — contain account and phone details, kept local
+screenshots/
